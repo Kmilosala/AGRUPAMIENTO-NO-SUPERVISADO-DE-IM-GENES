@@ -1,0 +1,9 @@
+tensorflow
+opendatasets
+kaggle
+numpy
+pandas
+matplotlib
+opencv-python
+scikit-learn
+scipy
