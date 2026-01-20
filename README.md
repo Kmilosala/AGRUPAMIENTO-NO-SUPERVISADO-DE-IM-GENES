@@ -1,4 +1,4 @@
-# Rubrica IA – Curso 3 – Parte 2
+# Rubrica IA – Corte 3 – Parte 2
 
 ## Clustering no supervisado de radiografías de tórax
 
@@ -10,7 +10,7 @@ Se emplea una **CNN preentrenada (MobileNetV2)** como extractor de característi
 
 ##  Objetivo
 
-Aplicar técnicas de **clustering no supervisado** sobre imágenes médicas para identificar patrones latentes entre radiografías **normales** y con **neumonía**, cumpliendo con la rúbrica del Curso 3 de Inteligencia Artificial.
+Aplicar técnicas de **clustering no supervisado** sobre imágenes médicas para identificar patrones latentes entre radiografías **normales** y con **neumonía**, cumpliendo con la rúbrica del Corte 3 de Inteligencia Artificial.
 
 ---
 
